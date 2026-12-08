@@ -1,5 +1,9 @@
 # BTC Ledger: Trade 14 Assets, Keep the Most BTC
 
+[![make.fun](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kazunokoinobori/makefun-btc-ledger-1208/rank.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/leaderboard)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kazunokoinobori/makefun-btc-ledger-1208/reward.svg)](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+
 A streaming trading bot for the make.fun BTC Ledger competition
 (`u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4`).
 
